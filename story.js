@@ -92,6 +92,15 @@ window.STORY = {
     "Dragens æg": { ikon: "🥚", tekst: "Stort som en kiste og koldt som is. Noget bevæger sig derinde." },
     "Uglefjer": { ikon: "🪶", tekst: "Vis den til Isvinge, så ved hun, at du kommer som ven." },
     "Tom eliksirflaske": { ikon: "🧪", tekst: "Her var engang en eliksir med kæmpestyrke." },
+    "Dværgerune": { ikon: "🪨", tekst: "En stentavle med en rune. Til venner af Jernbjerget." },
+    "Konens hilsen": { ikon: "💬", tekst: "Grimhild skylder den gamle kone fra Vildmose en tjeneste." },
+    "Sølvpulver": { ikon: "✨", tekst: "Kast det mod skyggerne, så brænder de som papir. Én gang." },
+    "Ylvas løfte": { ikon: "👑", tekst: "Spøgelsesprinsessen Ylva bad dig huske hende." },
+    "Rusten nøgle": { ikon: "🗝️", tekst: "En rusten nøgle med Vardraks tegn." },
+    "Fangernes hjælp": { ikon: "✊", tekst: "De befriede fanger stormer ind, når du giver tegn." },
+    "Skarres aftale": { ikon: "🤝", tekst: "Halvdelen af det guld, du finder, tilhører smugleren Skarre." },
+    "Havfolkets løfte": { ikon: "🔱", tekst: "Når du kæmper mod Morga, kæmper havfolket med dig." },
+    "Havets Hjerte": { ikon: "🫧", tekst: "En perle så stor som et æble, der lyser i alle havets farver." },
 
     // Brugbare ting
     "Helbredende urter": { ikon: "🌿", tekst: "Gnid dem i et sår, så lukker det sig som ved trylleri.", brug: { udholdenhed: 8 } },

@@ -10,32 +10,37 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <button class="lydknap" id="lyd" type="button">🔇</button>
+  <div class="topknapper">
+    <button class="sprogknap" id="sprog" type="button">🇬🇧 English</button>
+    <button class="lydknap" id="lyd" type="button">🔇</button>
+  </div>
   <div class="layout">
     <main class="bog" id="bog" aria-live="polite">
       <!-- game.js fylder indhold her -->
     </main>
 
     <aside class="ark" id="ark" hidden>
-      <h2>Eventyrark</h2>
+      <h2 data-ui="ark">Eventyrark</h2>
       <dl class="stats">
-        <div><dt>Evne</dt><dd id="stat-evne">–</dd></div>
-        <div><dt>Udholdenhed</dt><dd id="stat-udholdenhed">–</dd></div>
-        <div><dt>Held</dt><dd id="stat-held">–</dd></div>
-        <div><dt>Karisma</dt><dd id="stat-karisma">–</dd></div>
-        <div><dt>Guld</dt><dd id="stat-guld">–</dd></div>
+        <div><dt data-stat="evne">Evne</dt><dd id="stat-evne">–</dd></div>
+        <div><dt data-stat="udholdenhed">Udholdenhed</dt><dd id="stat-udholdenhed">–</dd></div>
+        <div><dt data-stat="held">Held</dt><dd id="stat-held">–</dd></div>
+        <div><dt data-stat="karisma">Karisma</dt><dd id="stat-karisma">–</dd></div>
+        <div><dt data-stat="guld">Guld</dt><dd id="stat-guld">–</dd></div>
       </dl>
-      <h3>Oppakning</h3>
+      <h3 data-ui="oppakning">Oppakning</h3>
       <ul class="inventar" id="inventar"></ul>
-      <h3 id="foelge-titel" hidden>Følge</h3>
+      <h3 id="foelge-titel" data-ui="foelge" hidden>Følge</h3>
       <ul class="inventar foelge" id="foelge" hidden></ul>
-      <button class="lille" id="kort" type="button">🗺️ Kort</button>
-      <button class="lille" id="opdagelser" type="button">📜 Opdagelser</button>
-      <button class="lille" id="forfra" type="button">Start forfra</button>
+      <button class="lille" id="kort" type="button" data-ui="kort">🗺️ Kort</button>
+      <button class="lille" id="opdagelser" type="button" data-ui="opdagelser">📜 Opdagelser</button>
+      <button class="lille" id="forfra" type="button" data-ui="forfra">Start forfra</button>
     </aside>
   </div>
 
+  <script src="i18n.js"></script>
   <script src="story.js"></script>
+  <script src="story-en.js"></script>
   <script src="game.js"></script>
 </body>
 </html>
